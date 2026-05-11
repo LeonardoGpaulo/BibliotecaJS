@@ -30,6 +30,22 @@ const LivrosEncontrados = [{
     autor: "Masashi Kishimoto",
     ano: 1999,
     disponivel: true
+},
+{
+    id: 5,
+    imagem: "https://i.ytimg.com/vi/03dhtuWST4I/maxresdefault.jpg",
+    titulo: "Dragon ball",
+    autor: "Akira Toriyama",
+    ano: 1984,
+    disponivel: true
+},
+{
+    id: 6,
+    imagem: "https://assets1.ignimgs.com/thumbs/userUploaded/2019/9/30/aott-thumb-1569878931795.jpg?width=1280",
+    titulo: "Attack on titan",
+    autor: "Hajime isayama",
+    ano: 2009,
+    disponivel: true
 }];
 
 function exibirLivros(LivrosEncontrados){
@@ -75,18 +91,16 @@ function exibirLivros(LivrosEncontrados){
             botao.textContent = "Reservado";
             botao.disabled = true;
             status.textContent = "indisponivel";
-            status.classList.remove("disponivel")
-            status.classList.add("indisponivel")
-        })
-
-
+            status.classList.remove("disponivel");
+            status.classList.add("indisponivel");
+        });
+        
         card.appendChild(img);
         card.appendChild(titulo);
         card.appendChild(autor);
         card.appendChild(ano);
         card.appendChild(status);
         card.appendChild(botao);
-
         ResultadosBusca.appendChild(card);
     });
 
